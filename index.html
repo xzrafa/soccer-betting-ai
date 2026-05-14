@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soccer Betting AI - Smart Predictions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>⚽ Soccer Betting AI</h1>
+                <p>AI-Powered Betting Tips for Soccer Matches</p>
+            </div>
+        </header>
+
+        <!-- Controls -->
+        <div class="controls">
+            <div class="date-selector">
+                <label for="date-input">Select Date:</label>
+                <input type="date" id="date-input">
+            </div>
+            <button id="fetch-btn" class="btn btn-primary">Load Games</button>
+        </div>
+
+        <!-- Loading Indicator -->
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Analyzing games and generating AI tips...</p>
+        </div>
+
+        <!-- Error Message -->
+        <div id="error" class="error hidden"></div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Summary Stats -->
+            <div id="summary" class="summary hidden">
+                <div class="stat-card">
+                    <div class="stat-value" id="stat-games">0</div>
+                    <div class="stat-label">Games Today</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="stat-high">0</div>
+                    <div class="stat-label">High Confidence</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="stat-medium">0</div>
+                    <div class="stat-label">Medium Confidence</div>
+                </div>
+            </div>
+
+            <!-- Games List -->
+            <div id="games-container" class="games-container">
+                <!-- Games will be loaded here -->
+            </div>
+
+            <!-- No Games Message -->
+            <div id="no-games" class="no-games hidden">
+                <p>No games found for this date. Try another day!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="api.js"></script>
+    <script src="ai.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
